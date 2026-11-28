@@ -1,0 +1,1 @@
+ 20261119-211821,[command] python run_expid.py --config ./config/baseline --expid DIN_baseline --gpu 0,[exp_id] DIN_baseline,[dataset_id] baseline,[train] N.A.,[val] AUC: 0.811895 - logloss: 2.418900
