@@ -1,1 +1,0 @@
- 20261119-214924,[command] python run_expid.py --config ./config/mine --expid DIN_mine --gpu 0,[exp_id] DIN_mine,[dataset_id] mine,[train] N.A.,[val] AUC: 0.790476 - logloss: 2.271592
